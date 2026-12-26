@@ -152,19 +152,7 @@ def check_nn_config(f_config):
             "data_format",
             "dropout",
         ]
-    if f_config["model_type"] in ["gru", "GRU"]:
-        required_parameters = [
-            "item_embedding_dim",
-            "cate_embedding_dim",
-            "max_seq_length",
-            "loss",
-            "method",
-            "user_vocab",
-            "item_vocab",
-            "cate_vocab",
-            "hidden_size",
-        ]
-    elif f_config["model_type"] in ["caser", "CASER", "Caser"]:
+    if f_config["model_type"] in ["caser", "CASER", "Caser"]:
         required_parameters = [
             "item_embedding_dim",
             "cate_embedding_dim",
