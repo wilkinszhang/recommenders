@@ -57,6 +57,7 @@ nightly:
     - tests/smoke/recommenders/models/test_deeprec_model.py::test_model_dkn
     - tests/smoke/recommenders/models/test_deeprec_model.py::test_model_dkn_item2item
     - tests/functional/examples/test_notebooks_gpu.py::test_dkn_quickstart_functional
+    - tests/functional/examples/test_notebooks_gpu.py::test_gru_quickstart_functional
     - tests/functional/examples/test_notebooks_gpu.py::test_slirec_quickstart_functional
 
   group_gpu_002:
@@ -463,6 +464,7 @@ pr_gate:
     - tests/unit/recommenders/models/test_deeprec_model.py::test_nextitnet_component_definition
     - tests/unit/recommenders/models/test_sli_rec.py
     - tests/unit/recommenders/models/test_caser.py
+    - tests/unit/recommenders/models/test_gru.py
     - tests/unit/recommenders/models/test_xdeepfm.py
     - tests/unit/recommenders/models/test_fcn_net.py
     - tests/unit/recommenders/models/test_ffm_dataset.py

@@ -20,7 +20,7 @@ In this directory, notebooks are provided to perform a quick demonstration of di
 | [sar_azureml_designer](sar_movieratings_with_azureml_designer.ipynb) | MovieLens | Python CPU | An example of how to implement SAR on [AzureML Designer](https://docs.microsoft.com/en-us/azure/machine-learning/concept-designer). |
 | [a2svd](sequential_recsys_amazondataset.ipynb) | Amazon | Python CPU, GPU | Use A2SVD [11] to predict a set of movies the user is going to interact in a short time. |
 | [caser](sequential_recsys_amazondataset.ipynb) | Amazon | Python CPU, GPU | Use Caser [12] to predict a set of movies the user is going to interact in a short time. |
-| [gru](sequential_recsys_amazondataset.ipynb) | Amazon | Python CPU, GPU | Use GRU [13] to predict a set of movies the user is going to interact in a short time. |
+| [gru](gru_amazon.ipynb) | Amazon | Python CPU, GPU | Use a GRU [13] in PyTorch to rank movies from a user's review history. |
 | [nextitnet](sequential_recsys_amazondataset.ipynb) | Amazon | Python CPU, GPU | Use NextItNet [14] to predict a set of movies the user is going to interact in a short time. |
 | [sli-rec](slirec_amazon.ipynb) | Amazon | Python CPU, GPU | Use SLi-Rec [11] (PyTorch) to predict a set of movies the user is going to interact in a short time. |
 | [two-tower](two_tower_movielens.ipynb) | MovieLens | Python CPU, GPU | Utilizing a Two-Tower (dual-encoder) model [15] to retrieve top-k movie candidates in a Python+GPU (PyTorch) environment, using movie genres as item features.

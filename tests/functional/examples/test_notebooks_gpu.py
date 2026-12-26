@@ -292,6 +292,26 @@ def test_wide_deep_functional(
 
 @pytest.mark.gpu
 @pytest.mark.notebooks
+def test_gru_quickstart_functional(notebooks, output_notebook, kernel_name):
+    execute_notebook(
+        notebooks["gru_quickstart"],
+        output_notebook,
+        kernel_name=kernel_name,
+        parameters={
+            "data_path": "tests/resources/deeprec/slirec",
+            "EPOCHS": 10,
+            "BATCH_SIZE": 400,
+            "RANDOM_SEED": 42,
+        },
+    )
+    results = read_notebook(output_notebook)
+    assert results["auc"] == pytest.approx(0.6721, rel=TOL, abs=ABS_TOL)
+    assert results["group_auc"] == pytest.approx(0.6776, rel=TOL, abs=ABS_TOL)
+    assert results["ndcg@10"] == pytest.approx(0.5841, rel=TOL, abs=ABS_TOL)
+
+
+@pytest.mark.gpu
+@pytest.mark.notebooks
 @pytest.mark.parametrize(
     "data_path, epochs, batch_size, expected_values, seed",
     [

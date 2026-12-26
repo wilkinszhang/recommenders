@@ -108,7 +108,7 @@ Caser
 
 GRU
 ******************************
-.. automodule:: recommenders.models.deeprec.models.sequential.gru
+.. automodule:: recommenders.models.deeprec.models.sequential.pytorch.gru
     :members:
     :special-members: __init__
 
