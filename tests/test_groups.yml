@@ -152,6 +152,7 @@ pr_gate:
     - tests/data_validation/recommenders/datasets/test_wikidata.py::test_query_entity_description
     - tests/data_validation/recommenders/datasets/test_wikidata.py::test_search_wikidata_correct
     - tests/data_validation/recommenders/datasets/test_wikidata.py::test_search_wikidata_incorrect
+    - tests/unit/recommenders/datasets/test_amazon_reviews.py
     - tests/unit/recommenders/datasets/test_download_utils.py::test_maybe_download
     - tests/unit/recommenders/datasets/test_download_utils.py::test_maybe_download_wrong_bytes
     - tests/unit/recommenders/datasets/test_download_utils.py::test_maybe_download_maybe
