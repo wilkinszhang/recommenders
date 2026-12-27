@@ -32,7 +32,7 @@ Iterators
 .. automodule:: recommenders.models.deeprec.io.iterator
     :members:
     :special-members: __init__
-.. automodule:: recommenders.models.deeprec.io.nextitnet_iterator
+.. automodule:: recommenders.models.deeprec.io.nextitnet_dataset
     :members:
     :special-members: __init__
 .. automodule:: recommenders.models.deeprec.io.sequential_iterator
@@ -115,7 +115,7 @@ GRU
 
 NextItNet
 ******************************
-.. automodule:: recommenders.models.deeprec.models.sequential.nextitnet
+.. automodule:: recommenders.models.deeprec.models.sequential.pytorch.nextitnet
     :members:
     :special-members: __init__
 

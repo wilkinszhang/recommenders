@@ -239,19 +239,7 @@ class BaseModel:
         elif self.hparams.loss == "softmax":
             group = self.train_num_ngs + 1
             logits = tf.reshape(self.logit, (-1, group))
-            if self.hparams.model_type == "NextItNet":
-                labels = (
-                    tf.transpose(
-                        a=tf.reshape(
-                            self.iterator.labels,
-                            (-1, group, self.hparams.max_seq_length),
-                        ),
-                        perm=[0, 2, 1],
-                    ),
-                )
-                labels = tf.reshape(labels, (-1, group))
-            else:
-                labels = tf.reshape(self.iterator.labels, (-1, group))
+            labels = tf.reshape(self.iterator.labels, (-1, group))
             softmax_pred = tf.nn.softmax(logits, axis=-1)
             boolean_mask = tf.equal(labels, tf.ones_like(labels))
             mask_paddings = tf.ones_like(softmax_pred)
@@ -314,9 +302,11 @@ class BaseModel:
         gradients, variables = zip(*train_step.compute_gradients(self.loss))
         if self.hparams.is_clip_norm:
             gradients = [
-                None
-                if gradient is None
-                else tf.clip_by_norm(gradient, self.hparams.max_grad_norm)
+                (
+                    None
+                    if gradient is None
+                    else tf.clip_by_norm(gradient, self.hparams.max_grad_norm)
+                )
                 for gradient in gradients
             ]
         return train_step.apply_gradients(zip(gradients, variables))

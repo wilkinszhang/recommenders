@@ -69,7 +69,6 @@ def check_type(config):
         "L",
         "n_v",
         "n_h",
-        "kernel_size",
         "min_seq_length",
         "attention_size",
         "epochs",
@@ -119,7 +118,6 @@ def check_type(config):
         "activation",
         "dropout",
         "att_fcn_layer_sizes",
-        "dilations",
     ]
     for param in list_parameters:
         if param in config and not isinstance(config[param], list):
@@ -205,26 +203,6 @@ def check_nn_config(f_config):
             "attention_size",
             "hidden_size",
             "att_fcn_layer_sizes",
-        ]
-    elif f_config["model_type"] in [
-        "nextitnet",
-        "next_it_net",
-        "NextItNet",
-        "NEXT_IT_NET",
-    ]:
-        required_parameters = [
-            "item_embedding_dim",
-            "cate_embedding_dim",
-            "user_embedding_dim",
-            "max_seq_length",
-            "loss",
-            "method",
-            "user_vocab",
-            "item_vocab",
-            "cate_vocab",
-            "dilations",
-            "kernel_size",
-            "min_seq_length",
         ]
     else:
         required_parameters = []
